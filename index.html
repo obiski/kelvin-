@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Barcode Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Product Barcode Scanner</h1>
+    <div id="scanner-container">
+        <div id="interactive" class="viewport"></div>
+    </div>
+    <button id="start-scan-btn">Start Scanning</button>
+    <div id="result-container">
+        <h2>Scanned Barcode:</h2>
+        <p id="scanned-barcode">-</p>
+        <h2>Product Suggestions:</h2>
+        <ul id="product-suggestions"></ul>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/quagga/dist/quagga.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
